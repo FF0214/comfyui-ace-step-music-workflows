@@ -1,0 +1,32 @@
+# Model weights and large generated assets
+models/
+output/
+input/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+
+# Audio outputs
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.opus
+
+# Logs and temporary files
+*.log
+*.err
+*.part
+manual_render*/
+__pycache__/
+.pytest_cache/
+.cache/
+
+# Local environment
+.env
+.env.*
+.DS_Store
+Thumbs.db

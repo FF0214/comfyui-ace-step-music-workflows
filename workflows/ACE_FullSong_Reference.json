@@ -1,0 +1,1593 @@
+{
+  "id": "8b7e92b7-a299-4cba-981d-dcbda9a3d3a6",
+  "revision": 0,
+  "last_node_id": 303,
+  "last_link_id": 22,
+  "nodes": [
+    {
+      "id": 105,
+      "type": "DualCLIPLoader",
+      "pos": [
+        -308.6682431750943,
+        -769.1878721204162
+      ],
+      "size": [
+        380,
+        179.328125
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "CLIP名称1",
+          "name": "clip_name1",
+          "type": "COMBO",
+          "widget": {
+            "name": "clip_name1"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "CLIP名称2",
+          "name": "clip_name2",
+          "type": "COMBO",
+          "widget": {
+            "name": "clip_name2"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "类型",
+          "name": "type",
+          "type": "COMBO",
+          "widget": {
+            "name": "type"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "设备",
+          "name": "device",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "device"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            10
+          ]
+        }
+      ],
+      "title": "Reference - ACE Text Encoders",
+      "properties": {
+        "Node name for S&R": "DualCLIPLoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "models": [
+          {
+            "name": "qwen_0.6b_ace15.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/text_encoders/qwen_0.6b_ace15.safetensors",
+            "directory": "text_encoders"
+          },
+          {
+            "name": "qwen_1.7b_ace15.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/text_encoders/qwen_1.7b_ace15.safetensors",
+            "directory": "text_encoders"
+          }
+        ],
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "widgets_values": [
+        "qwen_0.6b_ace15.safetensors",
+        "qwen_1.7b_ace15.safetensors",
+        "ace",
+        "default"
+      ]
+    },
+    {
+      "id": 106,
+      "type": "VAELoader",
+      "pos": [
+        -300.36739186094735,
+        -525.5516987723354
+      ],
+      "size": [
+        380,
+        82
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "vae名称",
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            9,
+            20
+          ]
+        }
+      ],
+      "title": "Reference - ACE VAE",
+      "properties": {
+        "Node name for S&R": "VAELoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "models": [
+          {
+            "name": "ace_1.5_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/vae/ace_1.5_vae.safetensors",
+            "directory": "vae"
+          }
+        ],
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "widgets_values": [
+        "a"
+      ]
+    },
+    {
+      "id": 98,
+      "type": "EmptyAceStep1.5LatentAudio",
+      "pos": [
+        -247.69440535906415,
+        -20.649225210686836
+      ],
+      "size": [
+        314.875,
+        111.328125
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "秒数",
+          "name": "seconds",
+          "type": "FLOAT",
+          "widget": {
+            "name": "seconds"
+          },
+          "link": 12
+        },
+        {
+          "localized_name": "批量大小",
+          "name": "batch_size",
+          "type": "INT",
+          "widget": {
+            "name": "batch_size"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "Latent",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            5
+          ]
+        }
+      ],
+      "title": "Reference - Duration / Batch",
+      "properties": {
+        "Node name for S&R": "EmptyAceStep1.5LatentAudio",
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "widgets_values": [
+        210,
+        1
+      ]
+    },
+    {
+      "id": 47,
+      "type": "ConditioningZeroOut",
+      "pos": [
+        385.29107212230474,
+        -50.28556787661978
+      ],
+      "size": [
+        425.609375,
+        59.21875
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "条件",
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "条件",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            4
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ConditioningZeroOut",
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 3,
+      "type": "KSampler",
+      "pos": [
+        1075.4749661001747,
+        -601.8257962110123
+      ],
+      "size": [
+        329.375,
+        316.65625
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 2
+        },
+        {
+          "localized_name": "正面条件",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 3
+        },
+        {
+          "localized_name": "负面条件",
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 4
+        },
+        {
+          "localized_name": "Latent图像",
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 5
+        },
+        {
+          "localized_name": "种子",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 6
+        },
+        {
+          "localized_name": "步数",
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "cfg",
+          "name": "cfg",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "采样器名称",
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "调度器",
+          "name": "scheduler",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "降噪",
+          "name": "denoise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "denoise"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "Latent",
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            8
+          ]
+        }
+      ],
+      "title": "Reference - KSampler",
+      "properties": {
+        "Node name for S&R": "KSampler",
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "widgets_values": [
+        0,
+        "fixed",
+        8,
+        1,
+        "euler",
+        "simple",
+        1
+      ]
+    },
+    {
+      "id": 78,
+      "type": "ModelSamplingAuraFlow",
+      "pos": [
+        1045.923339335734,
+        -779.3194303184813
+      ],
+      "size": [
+        329.375,
+        79.328125
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 7
+        },
+        {
+          "localized_name": "移位",
+          "name": "shift",
+          "type": "FLOAT",
+          "widget": {
+            "name": "shift"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2
+          ]
+        }
+      ],
+      "title": "Reference - AuraFlow Shift",
+      "properties": {
+        "Node name for S&R": "ModelSamplingAuraFlow",
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "widgets_values": [
+        null
+      ]
+    },
+    {
+      "id": 18,
+      "type": "VAEDecodeAudio",
+      "pos": [
+        1539.1684633153204,
+        -621.6355973640578
+      ],
+      "size": [
+        225,
+        71.328125
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "Latent",
+          "name": "samples",
+          "type": "LATENT",
+          "link": 8
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "type": "VAE",
+          "link": 9
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "音频",
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "links": [
+            14
+          ]
+        }
+      ],
+      "title": "Reference - Decode Audio",
+      "properties": {
+        "Node name for S&R": "VAEDecodeAudio",
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 94,
+      "type": "TextEncodeAceStepAudio1.5",
+      "pos": [
+        270,
+        -790
+      ],
+      "size": [
+        611.90625,
+        679.75
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "clip",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 10
+        },
+        {
+          "localized_name": "标签",
+          "name": "tags",
+          "type": "STRING",
+          "widget": {
+            "name": "tags"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "歌词",
+          "name": "lyrics",
+          "type": "STRING",
+          "widget": {
+            "name": "lyrics"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "种子",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 11
+        },
+        {
+          "localized_name": "每分钟节拍数",
+          "name": "bpm",
+          "type": "INT",
+          "widget": {
+            "name": "bpm"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "时长",
+          "name": "duration",
+          "type": "FLOAT",
+          "widget": {
+            "name": "duration"
+          },
+          "link": 13
+        },
+        {
+          "localized_name": "拍号",
+          "name": "timesignature",
+          "type": "COMBO",
+          "widget": {
+            "name": "timesignature"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "语言",
+          "name": "language",
+          "type": "COMBO",
+          "widget": {
+            "name": "language"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "调式",
+          "name": "keyscale",
+          "type": "COMBO",
+          "widget": {
+            "name": "keyscale"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "生成音频代码",
+          "name": "generate_audio_codes",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "generate_audio_codes"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "cfg_scale",
+          "name": "cfg_scale",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg_scale"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "temperature",
+          "name": "temperature",
+          "type": "FLOAT",
+          "widget": {
+            "name": "temperature"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "top_p",
+          "name": "top_p",
+          "type": "FLOAT",
+          "widget": {
+            "name": "top_p"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "top_k",
+          "name": "top_k",
+          "type": "INT",
+          "widget": {
+            "name": "top_k"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "最小 p",
+          "name": "min_p",
+          "type": "FLOAT",
+          "widget": {
+            "name": "min_p"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "条件",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            1,
+            3,
+            21
+          ]
+        }
+      ],
+      "title": "Reference - Lyrics, Tags, BPM, Key",
+      "properties": {
+        "Node name for S&R": "TextEncodeAceStepAudio1.5",
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "widgets_values": [
+        "Mandarin pop full song, emotional female vocal, clean modern arrangement, verse pre-chorus chorus bridge structure, warm piano, soft guitar, tight pop drums, clear lead vocal, radio ready mix",
+        "[verse]\n城市的灯慢慢亮起\n我把心事写进风里\n那些没说完的梦\n还在夜色里呼吸\n\n[pre-chorus]\n如果明天会有新的光\n请让我再勇敢一点\n\n[chorus]\n我会穿过人海去拥抱你\n把所有遗憾都唱成旋律\n就算世界安静得只剩雨\n还有这首歌陪着我和你\n\n[verse]\n时间把故事推向远方\n也把答案放在路上\n那些温柔的回响\n变成我肩上的月光\n\n[bridge]\n别怕长夜漫长\n心会找到方向\n\n[chorus]\n我会穿过人海去拥抱你\n把所有遗憾都唱成旋律\n就算世界安静得只剩雨\n还有这首歌陪着我和你",
+        0,
+        "randomize",
+        88,
+        210,
+        "4",
+        "zh",
+        "A minor",
+        true,
+        2,
+        0.85,
+        0.9,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 104,
+      "type": "UNETLoader",
+      "pos": [
+        -306.0059368724226,
+        -934.3067662645351
+      ],
+      "size": [
+        380,
+        110
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "UNet名称",
+          "name": "unet_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "数据类型",
+          "name": "weight_dtype",
+          "type": "COMBO",
+          "widget": {
+            "name": "weight_dtype"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            7
+          ]
+        }
+      ],
+      "title": "Reference - ACE-Step 1.5 Turbo DiT",
+      "properties": {
+        "Node name for S&R": "UNETLoader",
+        "cnr_id": "comfy-core",
+        "ver": "0.11.1",
+        "models": [
+          {
+            "name": "acestep_v1.5_turbo.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/split_files/diffusion_models/acestep_v1.5_turbo.safetensors",
+            "directory": "diffusion_models"
+          }
+        ],
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "widgets_values": [
+        "acestep_v1.5_turbo.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 102,
+      "type": "PrimitiveNode",
+      "pos": [
+        -218.9714661526358,
+        -276.8608805443338
+      ],
+      "size": [
+        268.375,
+        82
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "links": [
+            6,
+            11
+          ]
+        }
+      ],
+      "title": "Reference - Seed",
+      "properties": {
+        "Run widget replace on values": false
+      },
+      "widgets_values": [
+        0,
+        "randomize"
+      ]
+    },
+    {
+      "id": 110,
+      "type": "PrimitiveFloat",
+      "pos": [
+        -232.3804729529324,
+        -158.68015995082447
+      ],
+      "size": [
+        270,
+        79.328125
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "值",
+          "name": "value",
+          "type": "FLOAT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "浮点",
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": [
+            12,
+            13
+          ]
+        }
+      ],
+      "title": "Reference - Song Duration",
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat",
+        "cnr_id": "comfy-core",
+        "ver": "0.12.3",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "widgets_values": [
+        null
+      ]
+    },
+    {
+      "id": 201,
+      "type": "AudioEqualizer3Band",
+      "pos": [
+        1781.2266001082364,
+        -753.0873121168374
+      ],
+      "size": [
+        320,
+        295.328125
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "音频",
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 14
+        },
+        {
+          "localized_name": "低频增益（dB）",
+          "name": "low_gain_dB",
+          "type": "FLOAT",
+          "widget": {
+            "name": "low_gain_dB"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "低频截止",
+          "name": "low_freq",
+          "type": "INT",
+          "widget": {
+            "name": "low_freq"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "中频增益（dB）",
+          "name": "mid_gain_dB",
+          "type": "FLOAT",
+          "widget": {
+            "name": "mid_gain_dB"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "中频中心",
+          "name": "mid_freq",
+          "type": "INT",
+          "widget": {
+            "name": "mid_freq"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "中频Q值",
+          "name": "mid_q",
+          "type": "FLOAT",
+          "widget": {
+            "name": "mid_q"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "高频增益（dB）",
+          "name": "high_gain_dB",
+          "type": "FLOAT",
+          "widget": {
+            "name": "high_gain_dB"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "高频截止",
+          "name": "high_freq",
+          "type": "INT",
+          "widget": {
+            "name": "high_freq"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "音频",
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "slot_index": 0,
+          "links": [
+            15
+          ]
+        }
+      ],
+      "title": "Reference - 3-Band EQ",
+      "properties": {
+        "Node name for S&R": "AudioEqualizer3Band"
+      },
+      "widgets_values": [
+        0,
+        100,
+        0,
+        1000,
+        0.707,
+        0,
+        5000
+      ]
+    },
+    {
+      "id": 202,
+      "type": "AudioAdjustVolume",
+      "pos": [
+        1776.002300356415,
+        -410.39572838105994
+      ],
+      "size": [
+        320,
+        90
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "音频",
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 15
+        },
+        {
+          "localized_name": "音量",
+          "name": "volume",
+          "type": "INT",
+          "widget": {
+            "name": "volume"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "音频",
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "slot_index": 0,
+          "links": [
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "title": "Reference - Output Gain",
+      "properties": {
+        "Node name for S&R": "AudioAdjustVolume"
+      },
+      "widgets_values": [
+        0
+      ]
+    },
+    {
+      "id": 210,
+      "type": "PreviewAudio",
+      "pos": [
+        2223.9515750613155,
+        -736.6358159996693
+      ],
+      "size": [
+        260,
+        88
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "音频",
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 16
+        },
+        {
+          "localized_name": "音频UI",
+          "name": "audioUI",
+          "type": "AUDIO_UI",
+          "widget": {
+            "name": "audioUI"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "title": "Reference - Preview",
+      "properties": {
+        "Node name for S&R": "PreviewAudio"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 211,
+      "type": "SaveAudio",
+      "pos": [
+        2210.0200559121326,
+        -581.2266820947103
+      ],
+      "size": [
+        320,
+        112
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "音频",
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 17
+        },
+        {
+          "localized_name": "文件名前缀",
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "音频UI",
+          "name": "audioUI",
+          "type": "AUDIO_UI",
+          "widget": {
+            "name": "audioUI"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "title": "Reference - Save FLAC",
+      "properties": {
+        "Node name for S&R": "SaveAudio"
+      },
+      "widgets_values": [
+        "ace_step/fullsong/reference_flac"
+      ]
+    },
+    {
+      "id": 212,
+      "type": "SaveAudioMP3",
+      "pos": [
+        2210.0200559121326,
+        -410.4613790487582
+      ],
+      "size": [
+        320,
+        146
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "音频",
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 18
+        },
+        {
+          "localized_name": "文件名前缀",
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "质量",
+          "name": "quality",
+          "type": "COMBO",
+          "widget": {
+            "name": "quality"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "audioUI",
+          "name": "audioUI",
+          "type": "AUDIO_UI",
+          "widget": {
+            "name": "audioUI"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "title": "Reference - Save MP3",
+      "properties": {
+        "Node name for S&R": "SaveAudioMP3"
+      },
+      "widgets_values": [
+        "ace_step/fullsong/reference_mp3",
+        "320k"
+      ]
+    },
+    {
+      "id": 301,
+      "type": "LoadAudio",
+      "pos": [
+        994.4055886077938,
+        -1.9104290277602374
+      ],
+      "size": [
+        300,
+        151.328125
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "音频",
+          "name": "audio",
+          "type": "COMBO",
+          "widget": {
+            "name": "audio"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "音频UI",
+          "name": "audioUI",
+          "type": "AUDIO_UI",
+          "widget": {
+            "name": "audioUI"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "选择文件上传",
+          "name": "upload",
+          "type": "AUDIOUPLOAD",
+          "widget": {
+            "name": "upload"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "音频",
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "slot_index": 0,
+          "links": [
+            19
+          ]
+        }
+      ],
+      "title": "Optional - Load Reference Audio",
+      "properties": {
+        "Node name for S&R": "LoadAudio"
+      },
+      "widgets_values": [
+        "",
+        null,
+        null
+      ]
+    },
+    {
+      "id": 302,
+      "type": "VAEEncodeAudio",
+      "pos": [
+        1329.1549520185422,
+        62.997537585780954
+      ],
+      "size": [
+        230.65625,
+        80
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "音频",
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 19
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "type": "VAE",
+          "link": 20
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "Latent",
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            22
+          ]
+        }
+      ],
+      "title": "Optional - Encode Reference",
+      "properties": {
+        "Node name for S&R": "VAEEncodeAudio"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 303,
+      "type": "ReferenceTimbreAudio",
+      "pos": [
+        1623.4823438521798,
+        20.2532668890587
+      ],
+      "size": [
+        269.375,
+        95.328125
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "条件",
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 21
+        },
+        {
+          "localized_name": "潜空间",
+          "name": "latent",
+          "shape": 7,
+          "type": "LATENT",
+          "link": 22
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "条件",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "title": "Optional - Apply Reference Timbre",
+      "properties": {
+        "Node name for S&R": "ReferenceTimbreAudio"
+      },
+      "widgets_values": []
+    }
+  ],
+  "links": [
+    [
+      1,
+      94,
+      0,
+      47,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      2,
+      78,
+      0,
+      3,
+      0,
+      "MODEL"
+    ],
+    [
+      3,
+      94,
+      0,
+      3,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      4,
+      47,
+      0,
+      3,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      5,
+      98,
+      0,
+      3,
+      3,
+      "LATENT"
+    ],
+    [
+      6,
+      102,
+      0,
+      3,
+      4,
+      "INT"
+    ],
+    [
+      7,
+      104,
+      0,
+      78,
+      0,
+      "MODEL"
+    ],
+    [
+      8,
+      3,
+      0,
+      18,
+      0,
+      "LATENT"
+    ],
+    [
+      9,
+      106,
+      0,
+      18,
+      1,
+      "VAE"
+    ],
+    [
+      10,
+      105,
+      0,
+      94,
+      0,
+      "CLIP"
+    ],
+    [
+      11,
+      102,
+      0,
+      94,
+      3,
+      "INT"
+    ],
+    [
+      12,
+      110,
+      0,
+      98,
+      0,
+      "FLOAT"
+    ],
+    [
+      13,
+      110,
+      0,
+      94,
+      5,
+      "FLOAT"
+    ],
+    [
+      14,
+      18,
+      0,
+      201,
+      0,
+      "AUDIO"
+    ],
+    [
+      15,
+      201,
+      0,
+      202,
+      0,
+      "AUDIO"
+    ],
+    [
+      16,
+      202,
+      0,
+      210,
+      0,
+      "AUDIO"
+    ],
+    [
+      17,
+      202,
+      0,
+      211,
+      0,
+      "AUDIO"
+    ],
+    [
+      18,
+      202,
+      0,
+      212,
+      0,
+      "AUDIO"
+    ],
+    [
+      19,
+      301,
+      0,
+      302,
+      0,
+      "AUDIO"
+    ],
+    [
+      20,
+      106,
+      0,
+      302,
+      1,
+      "VAE"
+    ],
+    [
+      21,
+      94,
+      0,
+      303,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      22,
+      302,
+      0,
+      303,
+      1,
+      "LATENT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "Step 1 - Load Models",
+      "bounding": [
+        -347.70508555827564,
+        -1023.235423932188,
+        470.42211712166034,
+        652.1747837210867
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "Step 2 - Song Main Controls",
+      "bounding": [
+        -440.2913062018112,
+        -354.8918152844715,
+        579.6100403934897,
+        473.9167701213016
+      ],
+      "color": "#8e6fb5",
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "Step 3 - Lyrics / Style / Language",
+      "bounding": [
+        240,
+        -900,
+        700.0508391548321,
+        959.9689328785864
+      ],
+      "color": "#7c9b45",
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "Step 4 - Sampling",
+      "bounding": [
+        1015.9233393357343,
+        -869.3194303184813,
+        415.27703824770333,
+        603.3776971065492
+      ],
+      "color": "#b58b4b",
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "Step 5 - Decode / Post / Export",
+      "bounding": [
+        1518.271264308034,
+        -824.3801591498827,
+        1042.707185708136,
+        574.209840887244
+      ],
+      "color": "#9e4f5d",
+      "flags": {}
+    },
+    {
+      "id": 6,
+      "title": "Optional Reference Timbre Branch - enable/connect when using reference audio",
+      "bounding": [
+        964.4055886077937,
+        -91.9104290277601,
+        1075.7264461976356,
+        290.50127317850627
+      ],
+      "color": "#4f8f8f",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "workflowRendererVersion": "LG",
+    "ff_description": "ACE-Step full-song reference workflow: pure text path plus a prepared reference-audio branch.",
+    "ff_reference_instruction": "Default path stays pure text. To use reference audio, upload audio in LoadAudio, then connect ReferenceTimbreAudio output to KSampler positive input instead of the direct TextEncodeAceStepAudio1.5 link.",
+    "ff_link_format_fix": "Converted link records to classic LiteGraph array format so ComfyUI canvas renders existing links.",
+    "ff_link_visibility_fix": {
+      "fixed_at": "2026-05-16T11:42:03.459Z",
+      "old_id": "59455f26-4488-45e4-8619-70882c8a848f",
+      "reason": "Fresh workflow id plus classic LiteGraph array link records so ComfyUI Desktop renders existing connection lines."
+    },
+    "ds": {
+      "scale": 1.148479276654814,
+      "offset": [
+        -1437.1492415948221,
+        920.3670554450192
+      ]
+    }
+  },
+  "version": 0.4
+}
